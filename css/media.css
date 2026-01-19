@@ -1,0 +1,324 @@
+@media (min-width: 320px) and (max-width: 575.98px) {
+    .navbar-brand{
+        width: 150px;
+    }
+    .navbar .navbar-nav .nav-link::after{
+        display: none;
+    }
+    .navbar-nav{
+        padding: 20px 0;
+    }
+    .nav-item{
+        margin: 8px 0;
+    }
+    .nav-btn .cmn-btn{
+        padding: 16px 26px;
+    }
+    .banner-sec{
+        padding-block: 30px;
+    }
+    .banner-sec h1{
+        font-size: 60px;
+    }
+    .banner-sec p{
+        font-size: 14px;
+    }
+    .banner-sec .cmn-btn{
+        font-size: 14px;
+        padding: 15px 30px;
+        margin-bottom: 30px;
+    }
+    form{
+        margin: auto;
+    }
+    .form-head h2{
+        font-size: 20px;
+    }
+    input, textarea{
+        font-size: 14px;
+    }
+    input::placeholder, textarea::placeholder{
+        font-size: 14px;
+    }
+    input[type='submit']{
+        font-size: 14px;
+    }
+    .about-sec{
+        padding-block: 50px;
+    }
+    .about-text h2{
+        font-size: 30px;
+    }
+    .about-text p{
+        font-size: 14px;
+    }
+    .about-text .cmn-btn{
+        font-size: 14px;
+        padding: 15px 30px;
+    }
+    .card-sec{
+        padding-block: 50px;
+    }
+    .card-head h2{
+        font-size: 30px;
+    }
+    .card-head p{
+        font-size: 14px;
+    }
+    .card-body h5{
+        font-size: 18px;
+    }
+    .card-btn .cmn-btn{
+        font-size: 14px;
+        padding: 15px 30px;
+    }
+    .footer-logo{
+        width: 250px;
+    }
+    .footer-sec p{
+        font-size: 14px;
+    }
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .navbar-brand{
+        width: 170px;
+    }
+    .navbar .navbar-nav .nav-link::after{
+        display: none;
+    }
+    .navbar-nav{
+        padding: 20px 0;
+    }
+    .nav-item{
+        margin: 8px 0;
+    }
+    .nav-btn .cmn-btn{
+        padding: 17px 28px;
+    }
+    .banner-sec{
+        padding-block: 30px;
+    }
+    .banner-left{
+        width: 85%;
+        margin: auto;
+    }
+    .banner-sec h1{
+        font-size: 70px;
+    }
+    .banner-sec p{
+        font-size: 15px;
+    }
+    .banner-sec .cmn-btn{
+        font-size: 15px;
+        padding: 16px 33px;
+        margin-bottom: 30px;
+    }
+    form{
+        margin: auto;
+    }
+    .form-head h2{
+        font-size: 21px;
+    }
+    input, textarea{
+        font-size: 15px;
+    }
+    input::placeholder, textarea::placeholder{
+        font-size: 15px;
+    }
+    input[type='submit']{
+        font-size: 15px;
+    }
+    .about-sec{
+        padding-block: 60px;
+    }
+    .about-text h2{
+        font-size: 35px;
+    }
+    .about-text p{
+        font-size: 15px;
+    }
+    .about-text .cmn-btn{
+        font-size: 15px;
+        padding: 16px 32px;
+    }
+    .card-sec{
+        padding-block: 60px;
+    }
+    .card-head h2{
+        font-size: 35px;
+    }
+    .card-head p{
+        font-size: 15px;
+    }
+    .card-body h5{
+        font-size: 19px;
+    }
+    .card-btn .cmn-btn{
+        font-size: 15px;
+        padding: 16px 32px;
+    }
+    .footer-logo{
+        width: 280px;
+    }
+    .footer-sec p{
+        font-size: 15px;
+    }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .navbar-brand{
+        width: 190px;
+    }
+    .navbar .navbar-nav .nav-link::after{
+        display: none;
+    }
+    .navbar-nav{
+        padding: 20px 0;
+    }
+    .nav-item{
+        margin: 8px 0;
+    }
+    .nav-btn .cmn-btn{
+        padding: 18px 30px;
+    }
+    .banner-sec{
+        padding-block: 30px;
+    }
+    .banner-left{
+        width: 70%;
+        margin: auto;
+    }
+    .banner-sec h1{
+        font-size: 80px;
+    }
+    .banner-sec p{
+        font-size: 16px;
+    }
+    .banner-sec .cmn-btn{
+        font-size: 16px;
+        padding: 17px 35px;
+        margin-bottom: 30px;
+    }
+    form{
+        margin: auto;
+    }
+    .form-head h2{
+        font-size: 22px;
+    }
+    input, textarea{
+        font-size: 16px;
+    }
+    input::placeholder, textarea::placeholder{
+        font-size: 16px;
+    }
+    input[type='submit']{
+        font-size: 16px;
+    }
+    .about-sec{
+        padding-block: 80px;
+    }
+    .about-text{
+        width: 90%;
+        margin: auto;
+    }
+    .about-text h2{
+        font-size: 45px;
+    }
+    .about-text p{
+        font-size: 16px;
+    }
+    .about-text .cmn-btn{
+        font-size: 16px;
+        padding: 17px 34px;
+    }
+    .card-sec{
+        padding-block: 70px;
+    }
+    .card-head{
+        width: 80%;
+    }
+    .card-head h2{
+        font-size: 45px;
+    }
+    .card-head p{
+        font-size: 16px;
+    }
+    .card-body h5{
+        font-size: 21px;
+    }
+    .card-btn .cmn-btn{
+        font-size: 16px;
+        padding: 17px 34px;
+    }
+    .footer-logo{
+        width: 300px;
+    }
+    .footer-sec p{
+        font-size: 16px;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .navbar-brand{
+        width: 209px;
+    }
+    .banner-sec{
+        padding-block: 30px;
+    }
+    .banner-sec h1{
+        font-size: 100px;
+    }
+    .banner-sec p{
+        font-size: 18px;
+    }
+    .banner-sec .cmn-btn{
+        font-size: 18px;
+        padding: 19px 37px;
+    }
+    .form-head h2{
+        font-size: 24px;
+    }
+    input, textarea{
+        font-size: 18px;
+    }
+    input::placeholder, textarea::placeholder{
+        font-size: 18px;
+    }
+    input[type='submit']{
+        font-size: 18px;
+    }
+    .about-sec{
+        padding-block: 100px;
+    }
+    .about-text h2{
+        font-size: 50px;
+    }
+    .about-text p{
+        font-size: 18px;
+    }
+    .about-text .cmn-btn{
+        font-size: 18px;
+        padding: 19px 36px;
+    }
+    .card-sec{
+        padding-block: 100px;
+    }
+    .card-head h2{
+        font-size: 50px;
+    }
+    .card-head p{
+        font-size: 18px;
+    }
+    .card-body h5{
+        font-size: 23px;
+    }
+    .card-btn .cmn-btn{
+        font-size: 18px;
+        padding: 19px 36px;
+    }
+    .footer-logo{
+        width: 313px;
+    }
+    .footer-sec p{
+        font-size: 18px;
+    }
+}
+@media (min-width: 1200px) and (max-width: 1399.98px) {}
